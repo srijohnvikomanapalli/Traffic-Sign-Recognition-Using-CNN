@@ -1,0 +1,28 @@
+# Python and virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+.pytest_cache/
+
+# Local datasets, credentials, and generated model artifacts
+data/
+gtsrb/
+*.zip
+kaggle.json
+models/*.keras
+models/*.h5
+models/*.tflite
+checkpoints/
+export/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
