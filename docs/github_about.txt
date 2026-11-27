@@ -1,0 +1,5 @@
+Description:
+Traffic sign recognition on GTSRB with MobileNetV2 transfer learning, 99.06% test accuracy, unknown-sign rejection, and a Gradio demo.
+
+Topics:
+traffic-sign-recognition, computer-vision, mobilenetv2, transfer-learning, tensorflow, keras, gtsrb, gradio, deep-learning, image-classification
